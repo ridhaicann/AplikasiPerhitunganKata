@@ -27,7 +27,7 @@ public class PerhitunganKataFrame extends javax.swing.JFrame {
     private void initComponents() {
 
         jScrollPane1 = new javax.swing.JScrollPane();
-        jTextArea1 = new javax.swing.JTextArea();
+        txtInput = new javax.swing.JTextArea();
         jPanel1 = new javax.swing.JPanel();
         labelJudul = new javax.swing.JLabel();
         btnHitung = new javax.swing.JButton();
@@ -38,9 +38,9 @@ public class PerhitunganKataFrame extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jTextArea1.setColumns(20);
-        jTextArea1.setRows(5);
-        jScrollPane1.setViewportView(jTextArea1);
+        txtInput.setColumns(20);
+        txtInput.setRows(5);
+        jScrollPane1.setViewportView(txtInput);
 
         labelJudul.setFont(new java.awt.Font("Segoe UI", 3, 18)); // NOI18N
         labelJudul.setText("APLIKASI PENGHITUNG HARI");
@@ -197,11 +197,11 @@ public class PerhitunganKataFrame extends javax.swing.JFrame {
     private javax.swing.JButton btnHitung;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JScrollPane jScrollPane1;
-    private javax.swing.JTextArea jTextArea1;
     private javax.swing.JLabel labelJudul;
     private javax.swing.JLabel lblJumlahKalimat;
     private javax.swing.JLabel lblJumlahKarakter;
     private javax.swing.JLabel lblJumlahKata;
     private javax.swing.JLabel lblJumlahParagraf;
+    private javax.swing.JTextArea txtInput;
     // End of variables declaration//GEN-END:variables
 }
