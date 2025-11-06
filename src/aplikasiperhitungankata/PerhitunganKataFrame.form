@@ -115,7 +115,7 @@
             <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
               <Font name="Segoe UI" size="18" style="3"/>
             </Property>
-            <Property name="text" type="java.lang.String" value="APLIKASI PENGHITUNG HARI"/>
+            <Property name="text" type="java.lang.String" value="APLIKASI PENGHITUNG KATA"/>
           </Properties>
         </Component>
       </SubComponents>

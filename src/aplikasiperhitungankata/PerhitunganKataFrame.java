@@ -44,7 +44,7 @@ public class PerhitunganKataFrame extends javax.swing.JFrame {
         jScrollPane1.setViewportView(txtInput);
 
         labelJudul.setFont(new java.awt.Font("Segoe UI", 3, 18)); // NOI18N
-        labelJudul.setText("APLIKASI PENGHITUNG HARI");
+        labelJudul.setText("APLIKASI PENGHITUNG KATA");
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
